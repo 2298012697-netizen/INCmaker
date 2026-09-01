@@ -1,6 +1,5 @@
 {
     "version": 1.2,
-    "release_notes": "
-    1.链接到在线表格：海关编码、商品售价、SN后缀料号\n2. 2.重新设计主页面，使其更加美观\n3. 3.修复部分细节问题\n4. 4.自动提取SAP单号和自动填充后缀",
+    "release_notes": "1.链接到在线表格：海关编码、商品售价、SN后缀料号\n2. 2.重新设计主页面，使其更加美观\n3. 3.修复部分细节问题\n4. 4.自动提取SAP单号和自动填充后缀",
     "download_url": "https://arashivision.feishu.cn/wiki/CVMmwruV6iloSgkz8AjcQJIInIg"
 }
